@@ -10,6 +10,7 @@
   body { margin:0; font-family: "Segoe UI", Inter, Arial, sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
   header { background:var(--navy); color:#fff; padding:56px 20px 40px; text-align:center; }
   header h1 { margin:0 0 6px; font-size:2.2rem; }
+  .photo { width:140px; height:140px; border-radius:50%; border:4px solid #fff; object-fit:cover; margin-bottom:14px; }
   header p { margin:0; color:#d6e2f0; }
   nav { background:#fff; border-bottom:1px solid #dde3ea; position:sticky; top:0; z-index:1; }
   nav ul { list-style:none; margin:0 auto; padding:0 12px; display:flex; flex-wrap:wrap; justify-content:center; max-width:960px; }
@@ -31,6 +32,7 @@
 </head>
 <body>
 <header>
+  <img class="photo" src="img/photo.jpg" alt="Photo de Victor EBA'A CHI">
   <h1>Victor EBA'A CHI</h1>
   <p>BTS SIO option SLAM – Solutions logicielles et applications métiers</p>
   <p>2<sup>e</sup> année en alternance – Maestris BTS Lyon – Session 2027</p>
@@ -50,6 +52,8 @@
   <h2>Profil</h2>
   <p>Apprenti en BTS Services Informatiques aux Organisations, option SLAM. En alternance chez Apave, je travaille sur l'automatisation des tests d'applications web et sur des outils internes basés sur l'IA.</p>
   <p>Je m'intéresse au test logiciel, au développement d'applications et à l'intelligence artificielle.</p>
+  <h3>Mon objectif</h3>
+  <p>Après le BTS, je vise un <b>Bachelor à l'ESGI, option Intelligence artificielle et No-code</b>, pour concevoir des outils qui automatisent le travail répétitif.</p>
 </section>
 
 <section id="formation">
@@ -63,10 +67,10 @@
   <h2>Alternance – Apave</h2>
   <p class="muted">Pôle test et développement</p>
   <ul>
-    <li><b>Automatisation de tests</b> fonctionnels et de performance d'une application web (Katalon, puis Playwright).</li>
+    <li><b>Automatisation de tests</b> fonctionnels et de performance d'une application web avec Katalon (Groovy).</li>
     <li><b>Maintenance des scripts de tests</b> quand l'application évolue.</li>
-    <li><b>Agent IA de synthèse de tickets</b> (Python) : il transforme de 100 à 700 tickets en rapports synthétiques pour les Business Analysts.</li>
-    <li><b>Gestion de versions</b> avec Git : branches, pull, push, Merge Requests.</li>
+    <li><b>Agent IA de synthèse de tickets</b> (Gem Google Gemini) : il transforme de 100 à 700 tickets en rapports synthétiques pour les Business Analysts.</li>
+    <li><b>Gestion de versions</b> avec Git et GitLab : branches, pull, push, Merge Requests.</li>
     <li><b>Données de test</b> extraites d'une base Oracle avec DBeaver.</li>
     <li>Rédaction de cahiers de tests, de documentation et de comptes rendus hebdomadaires.</li>
   </ul>
@@ -86,20 +90,20 @@
       <h3>Automatisation de tests</h3>
       <p class="muted">Apave – depuis janvier 2026</p>
       <p>Écriture et maintenance de scénarios de tests automatisés pour vérifier qu'une application web fonctionne après chaque évolution.</p>
-      <p><span class="tag">Katalon</span><span class="tag">Groovy</span><span class="tag">Playwright</span></p>
+      <p><span class="tag">Katalon</span><span class="tag">Groovy</span><span class="tag">GitLab</span></p>
     </div>
     <div class="card">
       <h3>Agent IA de synthèse de tickets</h3>
       <p class="muted">Apave – 2025 à 2026</p>
       <p>Outil qui lit des centaines de tickets et produit des rapports clairs pour les Business Analysts. Suivi des performances et amélioration des prompts.</p>
-      <p><span class="tag">Python</span><span class="tag">CSV</span><span class="tag">JSON</span><span class="tag">IA</span></p>
+      <p><span class="tag">Google Gemini (Gem)</span><span class="tag">Prompt engineering</span><span class="tag">CSV</span></p>
     </div>
   </div>
 </section>
 
 <section id="competences">
   <h2>Compétences</h2>
-  <p><span class="tag">PHP</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">HTML / CSS</span><span class="tag">Git</span><span class="tag">Tests automatisés</span><span class="tag">Oracle / DBeaver</span><span class="tag">Maquettage</span><span class="tag">Gestion de projet</span></p>
+  <p><span class="tag">PHP</span><span class="tag">SQL</span><span class="tag">Prompt engineering</span><span class="tag">HTML / CSS</span><span class="tag">Git</span><span class="tag">Tests automatisés</span><span class="tag">Oracle / DBeaver</span><span class="tag">Maquettage</span><span class="tag">Gestion de projet</span></p>
 </section>
 
 <section id="veille">
