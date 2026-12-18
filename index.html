@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victor EBA'A CHI – Portfolio BTS SIO SLAM</title>
+<style>
+  :root { --navy:#0b2a4a; --blue:#0f5fa8; --bg:#f4f6f9; --text:#1a2433; --muted:#4a5568; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Inter, Arial, sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
+  header { background:var(--navy); color:#fff; padding:56px 20px 40px; text-align:center; }
+  header h1 { margin:0 0 6px; font-size:2.2rem; }
+  header p { margin:0; color:#d6e2f0; }
+  nav { background:#fff; border-bottom:1px solid #dde3ea; position:sticky; top:0; z-index:1; }
+  nav ul { list-style:none; margin:0 auto; padding:0 12px; display:flex; flex-wrap:wrap; justify-content:center; max-width:960px; }
+  nav a { display:block; padding:14px 14px; color:var(--navy); text-decoration:none; font-weight:600; }
+  nav a:hover, nav a:focus { color:var(--blue); text-decoration:underline; }
+  main { max-width:960px; margin:0 auto; padding:24px 20px 60px; }
+  section { background:#fff; border-radius:10px; padding:24px 28px; margin:20px 0; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  h2 { color:var(--navy); margin-top:0; border-bottom:3px solid var(--blue); display:inline-block; padding-bottom:4px; }
+  h3 { margin:18px 0 4px; color:var(--navy); }
+  .tag { display:inline-block; background:#e6eef7; color:var(--navy); border-radius:20px; padding:2px 12px; margin:2px 4px 2px 0; font-size:.88rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { border:1px solid #dde3ea; border-radius:8px; padding:16px; }
+  .card h3 { margin-top:0; }
+  .muted { color:var(--muted); font-size:.92rem; }
+  img { max-width:100%; border:1px solid #dde3ea; border-radius:6px; }
+  a { color:var(--blue); }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Victor EBA'A CHI</h1>
+  <p>BTS SIO option SLAM – Solutions logicielles et applications métiers</p>
+  <p>2<sup>e</sup> année en alternance – Maestris BTS Lyon – Session 2027</p>
+</header>
+
+<nav aria-label="Menu principal"><ul>
+  <li><a href="#profil">Profil</a></li>
+  <li><a href="#formation">Formation</a></li>
+  <li><a href="#alternance">Alternance</a></li>
+  <li><a href="#realisations">Réalisations</a></li>
+  <li><a href="#competences">Compétences</a></li>
+  <li><a href="#veille">Veille</a></li>
+</ul></nav>
+
+<main>
+<section id="profil">
+  <h2>Profil</h2>
+  <p>Apprenti en BTS Services Informatiques aux Organisations, option SLAM. En alternance chez Apave, je travaille sur l'automatisation des tests d'applications web et sur des outils internes basés sur l'IA.</p>
+  <p>Je m'intéresse au test logiciel, au développement d'applications et à l'intelligence artificielle.</p>
+</section>
+
+<section id="formation">
+  <h2>Formation</h2>
+  <h3>BTS SIO option SLAM – Maestris BTS Lyon</h3>
+  <p class="muted">2025 – 2027, en alternance</p>
+  <p>Développement d'applications (PHP, SQL, programmation objet), conception de bases de données, cybersécurité des services informatiques, gestion de projet.</p>
+</section>
+
+<section id="alternance">
+  <h2>Alternance – Apave</h2>
+  <p class="muted">Pôle test et développement</p>
+  <ul>
+    <li><b>Automatisation de tests</b> fonctionnels et de performance d'une application web (Katalon, puis Playwright).</li>
+    <li><b>Maintenance des scripts de tests</b> quand l'application évolue.</li>
+    <li><b>Agent IA de synthèse de tickets</b> (Python) : il transforme de 100 à 700 tickets en rapports synthétiques pour les Business Analysts.</li>
+    <li><b>Gestion de versions</b> avec Git : branches, pull, push, Merge Requests.</li>
+    <li><b>Données de test</b> extraites d'une base Oracle avec DBeaver.</li>
+    <li>Rédaction de cahiers de tests, de documentation et de comptes rendus hebdomadaires.</li>
+  </ul>
+</section>
+
+<section id="realisations">
+  <h2>Réalisations</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Maquette de l'application web GSB</h3>
+      <p class="muted">Formation – octobre à novembre 2026</p>
+      <p>Maquette ordinateur et mobile d'une application de suivi des visites et des frais pour les visiteurs médicaux du laboratoire GSB. Accessibilité vérifiée (WCAG niveau AA).</p>
+      <img src="img/gsb-tableau-de-bord.png" alt="Maquette GSB : tableau de bord du visiteur médical">
+      <p><span class="tag">FigCraft</span><span class="tag">UX / UI</span><span class="tag">Accessibilité</span></p>
+    </div>
+    <div class="card">
+      <h3>Automatisation de tests</h3>
+      <p class="muted">Apave – depuis janvier 2026</p>
+      <p>Écriture et maintenance de scénarios de tests automatisés pour vérifier qu'une application web fonctionne après chaque évolution.</p>
+      <p><span class="tag">Katalon</span><span class="tag">Groovy</span><span class="tag">Playwright</span></p>
+    </div>
+    <div class="card">
+      <h3>Agent IA de synthèse de tickets</h3>
+      <p class="muted">Apave – 2025 à 2026</p>
+      <p>Outil qui lit des centaines de tickets et produit des rapports clairs pour les Business Analysts. Suivi des performances et amélioration des prompts.</p>
+      <p><span class="tag">Python</span><span class="tag">CSV</span><span class="tag">JSON</span><span class="tag">IA</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <p><span class="tag">PHP</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">HTML / CSS</span><span class="tag">Git</span><span class="tag">Tests automatisés</span><span class="tag">Oracle / DBeaver</span><span class="tag">Maquettage</span><span class="tag">Gestion de projet</span></p>
+</section>
+
+<section id="veille">
+  <h2>Veille technologique</h2>
+  <h3>L'apprentissage autonome des modèles d'IA</h3>
+  <p>Comment les modèles d'IA apprennent à raisonner avec de moins en moins de données créées par des humains : du RLHF (2022) au RLVR (2025), jusqu'à Absolute Zero Reasoner, un modèle qui crée ses propres exercices.</p>
+  <p><a href="docs/veille-technologique.pdf">Lire ma fiche de veille (PDF)</a></p>
+</section>
+</main>
+
+<footer>Portfolio de Victor EBA'A CHI – BTS SIO SLAM – mis à jour en décembre 2026</footer>
+</body>
+</html>
